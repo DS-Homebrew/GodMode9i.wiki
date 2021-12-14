@@ -1,1 +1,1 @@
-GodMode9i's wiki can be found on the [DS-Homebrew Wiki](https://wiki.ds-homebrew.com/other/godmode9i).
+GodMode9i's wiki can be found on the [DS-Homebrew Wiki](https://wiki.ds-homebrew.com/godmode9i/).
